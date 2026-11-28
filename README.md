@@ -101,6 +101,9 @@ For S6, the eleven uncompressed LRAT traces total 64.92 GB (60.46 GiB) and are d
 │   └── verify_s6_lrat.py                  Independent CaDiCaL + lrat-check pipeline for S6
 ├── src/hp_folding/                        Core verifier, sequences, CP-SAT routability, polyomino & search modules
 ├── tests/                                 Pytest unit and exact optimality verification test suite
+├── solver.py                              Baseline simulated-annealing entry point built on src/hp_folding
+├── diagnostics/empirical_motif_library.json   Motif library read by src/hp_folding/fragment_assembly.py
+├── synthetic_corpus.json                  Synthetic benchmark corpus read by src/hp_folding/synthetic_bench.py
 └── pyproject.toml                         Package metadata and optional dependency groups
 ```
 
