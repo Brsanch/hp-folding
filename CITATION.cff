@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata below."
+type: software
+title: "Certified Optimality and a Spanning-Tree Core Diameter Bound for 2D HP Lattice Protein Folding"
+abstract: "Preprint. Not peer reviewed. This paper gives certified global optimality results for the two-dimensional hydrophobic-polar (2D HP) lattice protein folding problem on Z^2. It establishes unconditional optimality for S5 (C* = 23) and S9 (C* = 53) via the Harary-Harborth isoperimetric bound, and certifies S7 (C* = 36) and S8 (C* = 42) via minimum-perimeter Ferrers enumeration and bipartite parity across four independent solvers, with archived DRAT refutation proofs. It also proves a spanning-tree core diameter bound, valid for disconnected cores, that certifies C*(S6) = 19 for the published PP-prefix 50-mer S6, resolving the discrepancy with the canonical HH-prefix 2D50 (C* = 21), and archives machine-verified coordinates for S5-S10 and 2D50."
+authors:
+  - family-names: Sanchez
+    given-names: Bryan
+    orcid: "https://orcid.org/0009-0000-6080-5407"
+    affiliation: "Independent Researcher"
+license: Apache-2.0
+repository-code: "https://github.com/Brsanch/hp-folding"
+preferred-citation:
+  type: article
+  title: "Certified Optimality and a Spanning-Tree Core Diameter Bound for 2D HP Lattice Protein Folding"
+  authors:
+    - family-names: Sanchez
+      given-names: Bryan
+      orcid: "https://orcid.org/0009-0000-6080-5407"
+      affiliation: "Independent Researcher"
+  year: 2026
+  url: "https://github.com/Brsanch/hp-folding"
+  notes: "Preprint. Not peer reviewed."
